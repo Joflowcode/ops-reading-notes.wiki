@@ -27,6 +27,13 @@ What is important is that you understand that a portion of an IP address is allo
 
 [What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
 
+Per article Wireshark is a network protocol analyzer, or an application that captures packets from a network connection, such as from your computer to your home office or the internet. Packet is the name given to a discrete unit of data in a typical Ethernet network.
+
+Wireshark does 3 things as a packet sniffer:
+* Packet Capture
+* Filtering
+* Visualization
+
 
 Videos
 
