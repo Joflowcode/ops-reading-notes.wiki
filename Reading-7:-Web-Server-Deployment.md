@@ -11,8 +11,21 @@ That sounds fancy, but I'm still dipping my feet into networking so I understand
 
 I did some Google searching and read some Wikipedia articles and skimmed some tech blogs, but NGINX actually had a helpful section explaining the terms too.
 
-Reverse Proxy:
+[Reverse Proxy](https://www.nginx.com/resources/glossary/reverse-proxy-server/)
+
 A proxy server is a go‑between or intermediary server that forwards requests for content from multiple clients to different servers across the Internet. A reverse proxy server is a type of proxy server that typically sits behind the firewall in a private network and directs client requests to the appropriate backend server. A reverse proxy provides an additional level of abstraction and control to ensure the smooth flow of network traffic between clients and servers.
+
+[Load balancing](https://www.nginx.com/resources/glossary/load-balancing/)
+Load balancing refers to efficiently distributing incoming network traffic across a group of backend servers, also known as a server farm or server pool.
+
+
+
+Spending a little time on their website turned it from technobabble to something I can understand. 
+They also have a [glossary] (https://www.nginx.com/resources/glossary)
+![image](https://user-images.githubusercontent.com/104165087/189058347-cddc9874-601b-4769-95e5-2a2c7c6baa19.png)
+
+
+And [educational videos and articles](https://www.nginx.com/learn/)  breaking down topics such as API Gateway, Service mesh, and Web Application Firewalls (WAF). Definitely bookmarked.
 
 
 
