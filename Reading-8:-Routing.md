@@ -8,6 +8,8 @@ This was a useful guide breaking down all the Virtual Box settings.
 
 These are the Virtual Box network setting options:
 
+(Also to note, all the commands can be managed with the command "VBoxManage modifyvm" )
+
 * Not Attached
 * NAT
 * NAT Network
@@ -15,6 +17,11 @@ These are the Virtual Box network setting options:
 * Internal Network
 * Host-Only Adapter
 * Generic Driver
+
+
+Each Virtual Box can have up to 8 Nics (network adapters) which was new information for me because in the VirtualBox Gui there is only 4 tabs in Network adapter settings. But you can configure 8 via command line.
+
+
 
 
 Videos
