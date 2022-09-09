@@ -22,6 +22,15 @@ These are the Virtual Box network setting options:
 Each Virtual Box can have up to 8 Nics (network adapters) which was new information for me because in the VirtualBox Gui there is only 4 tabs in Network adapter settings. But you can configure 8 via command line.
 
 
+##### Types of Virtual Adapters
+
+There are 6 types in VirtualBox.
+
+The one I've noticed is Intel PRO/1000 MT Desktop (82540EM), which makes sense as it works great with any older versions of Windows (Vista and up), and most of Linux distributions. Haven't come across a Linux distribution it doesn't work for, but good to know there may be exceptions for it.
+
+Another one I wanted to note to remember was Intel PRO/1000 MT Server (82545EM). Per article "This adapter model is useful to import OVF templates from other platforms and can facilitate import process."
+
+Nice information to keep in mind when importing and if any issues pop up.
 
 
 Videos
