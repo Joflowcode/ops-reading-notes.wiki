@@ -32,6 +32,13 @@ Another one I wanted to note to remember was Intel PRO/1000 MT Server (82545EM).
 
 Nice information to keep in mind when importing and if any issues pop up.
 
+The other ones are AMD PCnet-PCI II (Am79C970A), which is based on AMD chips. Good for older Window systems.
+
+The next is "AMD PCnet-FAST III (Am79C973). This virtualized network adapter is supported by almost all guest operating systems that can run on VirtualBox. GRUB (the boot loader) can use this adapter for network boot. Similarly to the previous network adapter, this one is based AMD chip."
+
+And lastly "Paravirtualized Network Adapter (virtio-net) is a special case. Instead of virtualizing networking hardware that is supported by most operating systems, a guest operating system must provide a special software interface for virtualized environments"
+
+ 
 
 Videos
 [Network Topologies](https://www.professormesser.com/network-plus/n10-008/n10-008-video/network-topologies-5/)
