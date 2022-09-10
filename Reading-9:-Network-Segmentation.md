@@ -14,7 +14,7 @@ So this reading is dense and full of network calculations. For the sake of accur
 > So all four octets together add up to 32 bits, for a range of 0.0.0.0–255.255.255.255. In CIDR notation, this full range would be represented as 0.0.0.0/0. The final digit after the “/” represents how many bits make up the mask.
 
 He also included this helpful calculator.
-[Witchcraft aka Subnet calculations] (https://www.subnet-calculator.com/cidr.php)
+[Witchcraft aka Subnet calculations]88(https://www.subnet-calculator.com/cidr.php)
 
 Please give this writer a clap as requested as this is bookmarked. It is still a bit complicated but it reads easy so once it sinks in more it'll be great to review.
 
@@ -22,6 +22,10 @@ Please give this writer a clap as requested as this is bookmarked. It is still a
 
 
 [What Is Network Segmentation and Why It Matters?](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
+
+
+Network segmentation is when different parts of a computer network, or network zones, are separated by devices like bridges, switches and routers.
+
 
 Videos
 
