@@ -20,7 +20,10 @@ Types of VPNs:
 
 * Remote Access VPN - refers to a temporary connection set up between two or more users and a central location.
 
-* onnects more than one local-area network (LAN) to form a wide-area network (WAN)
+* Intranet-based Site-to-Site - connects more than one local-area network (LAN) to form a wide-area network (WAN)
+
+* Extranet-based Site-to-Site - each entity connects to the VPN and chooses what they want to make available to the other companies. In this way, they can collaborate and share without exposing proprietary data.
+
 Videos
 
 [Remote Access](https://www.professormesser.com/network-plus/n10-008/n10-008-video/remote-access-n10-008/)
