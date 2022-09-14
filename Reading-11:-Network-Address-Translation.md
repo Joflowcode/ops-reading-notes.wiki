@@ -26,6 +26,11 @@ Relevant info for lab work:
 
 Good to know the most appropriate way to set up NAT is on the border router.
 
+Also NAT masks the source port number to avoid confusing which reply belongs to which host. It also logs an entry in the NAT table.
+
+
+Lastly, "Inside refers to the addresses which must be translated. Outside refers to the addresses which are not in control of an organization. These are the network Addresses in which the translation of the addresses will be done."
+
 Videos
 
 [Network Address Translation (NAT)](https://www.professormesser.com/network-plus/n10-007/network-address-translation-3/)
