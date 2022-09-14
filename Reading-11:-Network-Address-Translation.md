@@ -20,6 +20,11 @@ NAT does quite a bit too:
 
 It also said my favorite word, that it **generally* ones on routers or firewalls. Interesting to learn what else. But as I've been learning in networking, just like the internet, there is also an exception, or rule to be negotiated for everything.
 
+Relevant info for lab work:
+
+> Generally, the border router is configured for NAT i.e the router which has one interface in the local (inside) network and one interface in the global (outside) network. When a packet traverse outside the local (inside) network, then NAT converts that local (private) IP address to a global (public) IP address. When a packet enters the local network, the global (public) IP address is converted to a local (private) IP address. 
+
+Good to know the most appropriate way to set up NAT is on the border router.
 
 Videos
 
